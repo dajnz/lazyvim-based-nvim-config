@@ -3,8 +3,8 @@
 ---------
 
 return {
-    'shortcuts/no-neck-pain.nvim',
-    version = '*',
+    "shortcuts/no-neck-pain.nvim",
+    version = "*",
 
     opts = {
         width = 120,
@@ -12,9 +12,9 @@ return {
 
     keys = {
         -- For EN keyboard layout
-        { '<leader>wc', '<CMD>NoNeckPain<CR>', desc = 'Toggle center buffer' },
+        { "<leader>wc", "<CMD>NoNeckPain<CR>", desc = "Toggle center buffer" },
 
         -- For RU keyboard layout
-        { '<leader>цс', '<CMD>NoNeckPain<CR>', desc = 'Toggle center buffer' },
-    }
+        { "<leader>цс", "<CMD>NoNeckPain<CR>", desc = "Toggle center buffer" },
+    },
 }

@@ -1,6 +1,6 @@
 return {
     {
-        'nvim-mini/mini.surround',
+        "nvim-mini/mini.surround",
 
         opts = {
             mappings = {
@@ -19,7 +19,6 @@ return {
                 -- Update `n_lines`
                 update_n_lines = "gsn",
             },
-        }
-
-    }
+        },
+    },
 }

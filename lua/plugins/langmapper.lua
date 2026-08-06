@@ -3,7 +3,7 @@
 ---------
 
 return {
-    'Wansmer/langmapper.nvim',
+    "Wansmer/langmapper.nvim",
     lazy = false,
     -- High priority is needed if you will use `autoremap()`
     priority = 1,
@@ -11,7 +11,7 @@ return {
     -- A fix for issues when using RU keyboard layout
     -- @see: https://github.com/Wansmer/langmapper.nvim/discussions/11#discussioncomment-11210683
     config = function(_, opts)
-        local lm = require "langmapper"
+        local lm = require("langmapper")
 
         lm.setup(opts)
         lm.hack_get_keymap()
@@ -20,7 +20,7 @@ return {
             pattern = "LazyDone",
             once = true,
             callback = function()
-                lm.automapping { global = true, buffer = false }
+                lm.automapping({ global = true, buffer = false })
             end,
         })
     end,
@@ -34,8 +34,8 @@ return {
             ru = {
                 -- Removed letters 'Ё' and 'ё' because it incorrectly maps them to '~' and '`'
                 -- This is because I'm using Mac aluminum keyboard
-                layout = 'ФИСВУАПРШОЛДЬТЩЗЙКЫЕГМЦЧНЯБЮЖЭХЪфисвуапршолдьтщзйкыегмцчнябюжхъэ'
-            }
-        }
-    }
+                layout = "ФИСВУАПРШОЛДЬТЩЗЙКЫЕГМЦЧНЯБЮЖЭХЪфисвуапршолдьтщзйкыегмцчнябюжхъэ",
+            },
+        },
+    },
 }

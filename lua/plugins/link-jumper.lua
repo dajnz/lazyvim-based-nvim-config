@@ -3,12 +3,12 @@
 ---------
 
 return {
-    'dajnz/link-jumper.nvim',
+    "dajnz/link-jumper.nvim",
 
     opts = {},
 
     keys = {
-        { 'gj', '<cmd>LinkJumperJump<cr>', desc = 'Jump to the link' },
-        { 'gb', '<cmd>LinkJumperGoBack<cr>', desc = 'Jump back by history' },
-    }
+        { "gj", "<cmd>LinkJumperJump<cr>", desc = "Jump to the link" },
+        { "gb", "<cmd>LinkJumperGoBack<cr>", desc = "Jump back by history" },
+    },
 }

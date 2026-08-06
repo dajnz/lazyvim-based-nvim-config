@@ -6,17 +6,17 @@ local M = {}
 
 -- Remapping keys for normal mode
 function M.nmap(lhs, rhs, desc)
-    vim.keymap.set('n', lhs, rhs, { silent = true, desc = desc })
+    vim.keymap.set("n", lhs, rhs, { silent = true, desc = desc })
 end
 
 -- Remapping keys for input mode
 function M.imap(lhs, rhs, desc)
-    vim.keymap.set('i', lhs, rhs, { silent = true, desc = desc })
+    vim.keymap.set("i", lhs, rhs, { silent = true, desc = desc })
 end
 
 -- Remapping keys for command line mode
 function M.cmap(lhs, rhs, desc)
-    vim.keymap.set('c', lhs, rhs, { silent = true, desc = desc })
+    vim.keymap.set("c", lhs, rhs, { silent = true, desc = desc })
 end
 
 -- Escaping special characters for mapping RU keys

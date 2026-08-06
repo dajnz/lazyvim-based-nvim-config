@@ -3,15 +3,15 @@
 ---------
 
 return {
-    'johmsalas/text-case.nvim',
+    "johmsalas/text-case.nvim",
     lazy = false,
 
     config = function()
-        require('textcase').setup({})
+        require("textcase").setup({})
     end,
 
     cmd = {
-        'Subs',
-        'TextCaseStartReplacingCommand',
+        "Subs",
+        "TextCaseStartReplacingCommand",
     },
 }

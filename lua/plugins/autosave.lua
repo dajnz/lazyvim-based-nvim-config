@@ -6,20 +6,20 @@
 -- get the filetype string of the current buffer
 local excluded_filetypes = {
     -- this one is especially useful if you use neovim as a commit message editor
-    'gitcommit',
+    "gitcommit",
     -- most of these are usually set to non-modifiable, which prevents autosaving
     -- by default, but it doesn't hurt to be extra safe.
-    'NvimTree',
-    'Outline',
-    'TelescopePrompt',
-    'alpha',
-    'dashboard',
-    'lazygit',
-    'neo-tree',
-    'oil',
-    'prompt',
-    'toggleterm',
-    'scratchpad',
+    "NvimTree",
+    "Outline",
+    "TelescopePrompt",
+    "alpha",
+    "dashboard",
+    "lazygit",
+    "neo-tree",
+    "oil",
+    "prompt",
+    "toggleterm",
+    "scratchpad",
 }
 
 local excluded_filenames = {
@@ -29,9 +29,9 @@ local excluded_filenames = {
 
 local function save_condition(buf)
     if
-        vim.tbl_contains(excluded_filetypes, vim.fn.getbufvar(buf, '&filetype'))
-        or vim.tbl_contains(excluded_filenames, vim.fn.expand('%:t'))
-        or vim.fn.getbufvar(buf, '&buftype') ~= ''
+        vim.tbl_contains(excluded_filetypes, vim.fn.getbufvar(buf, "&filetype"))
+        or vim.tbl_contains(excluded_filenames, vim.fn.expand("%:t"))
+        or vim.fn.getbufvar(buf, "&buftype") ~= ""
     then
         return false
     end
@@ -40,18 +40,18 @@ local function save_condition(buf)
 end
 
 return {
-    'okuuva/auto-save.nvim',
+    "okuuva/auto-save.nvim",
     -- see https://devhints.io/semver, alternatively use '*' to use the latest tagged release
-    version = '^1.0.0',
+    version = "^1.0.0",
     -- optional for lazy loading on command
-    cmd = 'ASToggle',
+    cmd = "ASToggle",
     -- optional for lazy loading on trigger events
-    event = { 'InsertLeave', 'TextChanged' },
+    event = { "InsertLeave", "TextChanged" },
 
     -- enabled = false,
 
     opts = {
         -- Disable autosaving for certain cases
-        condition = save_condition
+        condition = save_condition,
     },
 }
