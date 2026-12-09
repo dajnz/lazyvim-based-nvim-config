@@ -33,6 +33,7 @@ return {
                 {
                     { "<leader>k", group = "Kulala HTTP" },
                     { "<leader>m", group = "marks" },
+                    { "<leader>cr", group = "ReviewThem" },
                 },
             },
         },
