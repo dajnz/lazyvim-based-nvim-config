@@ -3,6 +3,7 @@
 -----------------------
 
 -- Getting config object for convenience
+local g = vim.g
 local o = vim.opt
 local ol = vim.opt_local
 
@@ -67,3 +68,8 @@ o.spelllang = { "ru_yo", "en_us" }
 -- Disable spellchecking rule for capital letter at the beginning of a sentence
 o.spellcapcheck = ""
 ol.spellcapcheck = ""
+
+---------
+-- Auto-formatting
+---------
+g.autoformat = false

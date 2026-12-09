@@ -40,6 +40,7 @@ return {
                         request = "launch",
                         name = "Listen for Xdebug",
                         port = 9003,
+                        idekey = "PHPSTORM",
                         -- Considering a project has .php-path-mappings.json file in its root
                         -- The file should be a map with in-container abs path => host system abs path
                         -- Make sure port 9003 is allowed in your local firewall
